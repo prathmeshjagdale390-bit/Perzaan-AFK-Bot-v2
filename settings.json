@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Perzaanlive",
+    "username": "Scaady64",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "fattusmpmc.aternos.me",
     "port": 58011,
-    "version": "1.21.1"
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
